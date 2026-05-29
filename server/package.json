@@ -1,0 +1,19 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.10.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "html-pdf-node": "^1.0.8",
+    "jsonwebtoken": "^9.0.3",
+    "marked": "^18.0.4",
+    "puppeteer": "^25.0.4"
+  }
+}
